@@ -2,7 +2,7 @@
 
 **Backend Developer** — Node.js, TypeScript, NestJS, Go, PostgreSQL · 3 tahun pengalaman membangun REST API & integrasi layanan pemerintah
 
-📍 Indonesia · 🌐 [badruti94.github.io](https://badruti94.github.io) · 📄 [CV](https://drive.google.com/file/d/1F5McMAaL4x4Stl0NZvJ-iGhPU6Rmo1bi/view) · ✉️ [badruakfm@gmail.com](mailto:badruakfm@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/badru-akfm) · 💬 [WhatsApp](https://wa.me/6285942192271)
+📍 Indonesia · 🌐 [badruti94.github.io](https://badruti94.github.io) · ✉️ [badruakfm@gmail.com](mailto:badruakfm@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/badru-akfm) · 💬 [WhatsApp](https://wa.me/6285942192271)
 
 ---
 
